@@ -1,6 +1,6 @@
 # Radja Genta Saputra
 
-Software Engineer and Tech Lead based in East Java, Indonesia. Currently leading development at **SIDIGS**, focusing on web architecture, backend systems, and developer tooling.
+Software Engineer and Tech Lead based in East Java, Indonesia. Currently working, focusing on web architecture, backend systems, and developer tooling.
 
 [Website](https://radjashiqnals.github.io) • [LinkedIn](https://linkedin.com/in/radja-genta-saputra) • [Discord](https://discord.com/users/249765993868427265) • [GitHub Sponsors](https://github.com/sponsors/RadjaShiqnals)
 
